@@ -57,6 +57,13 @@ Across this journey I have implemented systems end-to-end: from bare-metal embed
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
+**3D Reconstruction & Neural Rendering**
+
+![OpenCV](https://img.shields.io/badge/Camera_Calibration-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![COLMAP](https://img.shields.io/badge/COLMAP-000000?style=flat&logoColor=white)
+![GaussianSplatting](https://img.shields.io/badge/Gaussian_Splatting-4B0082?style=flat&logoColor=white)
+![Photogrammetry](https://img.shields.io/badge/Photogrammetry-8A2BE2?style=flat&logoColor=white)
+
 **Engineering & Embedded**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -97,6 +104,13 @@ GAN-based super-resolution architecture benchmarked against existing works on ae
 
 ### 🤖 Intelligent Swarm Robots for Surveillance
 5 autonomous field robots with PSO-based swarm intelligence, IR/PIR sensing, and transceiver-based inter-robot communication. Bachelor's dissertation: state-funded research grant recipient.
+
+---
+
+### 🔧 3D Perception of PCBs — Multi-View Imaging & Fiducial-Based Metric Calibration
+Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against differentiable Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for camera calibration and coordinate frame definition. Explored a U-Net based deep learning model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
+
+**Stack:** Meshroom · Gaussian Splatting (Jawset Potshot) · OpenCV · COLMAP · Python · U-Net
 
 ---
 
