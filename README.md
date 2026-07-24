@@ -96,6 +96,11 @@ Lightweight SLAM fusing odometry, IMU, and bearing-only ArUco observations. Demo
 ### 🗺️ Kinodynamic Frontier Exploration Planner
 RRT + tensioned B-spline smoothing + Pure Pursuit controller for continuous forward-motion exploration of unknown maps. Achieved full coverage in 65.7% of 35 simulation runs with under 1 forced stop per run on average, also deployed and tested on a real TurtleBot platform.
 
+### 🔧 3D Perception of PCBs — Multi-View Imaging & Fiducial-Based Metric Calibration
+Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against differentiable Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for camera calibration and coordinate frame definition. Explored a U-Net based deep learning model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
+
+**Stack:** Meshroom · Gaussian Splatting (Jawset Potshot) · OpenCV · COLMAP · Python · U-Net
+
 ### 🔬 Urban Rail Network Optimization · [Taylor & Francis 2024](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/) · [arXiv](https://arxiv.org/abs/2407.17508)
 AI-driven optimization framework for urban rail network planning integrating GIS spatial data with nature-inspired algorithms (PSO, GA). Evaluated across real urban landscape datasets and published as a Taylor & Francis book chapter.
 
@@ -104,15 +109,6 @@ GAN-based super-resolution architecture benchmarked against existing works on ae
 
 ### 🤖 Intelligent Swarm Robots for Surveillance
 5 autonomous field robots with PSO-based swarm intelligence, IR/PIR sensing, and transceiver-based inter-robot communication. Bachelor's dissertation: state-funded research grant recipient.
-
----
-
-### 🔧 3D Perception of PCBs — Multi-View Imaging & Fiducial-Based Metric Calibration
-Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against differentiable Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for camera calibration and coordinate frame definition. Explored a U-Net based deep learning model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
-
-**Stack:** Meshroom · Gaussian Splatting (Jawset Potshot) · OpenCV · COLMAP · Python · U-Net
-
----
 
 ## Publications
 
