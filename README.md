@@ -4,12 +4,12 @@
 
 ### Intelligent Field Robotics · Vision-Language AI · Autonomous Systems
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/Hariram-Sampath-Kumar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariram-sampath-kumar/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:s.hariram1001@gmail.com)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=5X3hs8QAAAAJ&hl=en)
 [![Profile Views](https://komarev.com/ghpvc/?username=ByteMastee&color=0e75b6&style=flat&label=Profile+Views)](https://github.com/ByteMastee)
 
-*Budapest, Hungary*
+*Salem, Tamil Nadu, India*
 
 </div>
 
@@ -17,24 +17,24 @@
 
 ## About
 
-I started in **Mechatronics Engineering** — building swarm robots from scratch with microcontrollers, IR/PIR sensors, and inter-robot transceivers, programming CNC machines with Arduino, and working with PLC automation systems. That foundation in hardware-software integration pushed me toward AI, where I worked on computer vision pipelines, GAN-based super-resolution, and nature-inspired optimization.
+I started in **Mechatronics Engineering**, building swarm robots from scratch with microcontrollers, IR/PIR sensors and inter-robot transceivers, programming CNC machines with Arduino, and working with PLC automation systems. That foundation in hardware-software integration pushed me toward AI, where I worked on computer vision pipelines, GAN-based super-resolution and nature-inspired optimization.
 
-Today, I am an **ERASMUS MUNDUS IFRoS scholar** (UdG, Spain & ELTE, Hungary) — one of the most competitive fully-funded robotics master's programmes in Europe. At **EUROKNOWS, Hungary**, I completed my thesis proposing and evaluating three progressively complex semantic mapping pipelines for mobile robotics — from a YOLO26 classical baseline to SAM2 + Qwen2.5-VL 3B open-vocabulary perception — improving Semantic Label Accuracy from 0.667 to 1.000, validated across 5 simulation environments and a real-world lab setting.
+I completed the **Erasmus Mundus Joint Master in Intelligent Field Robotic Systems (IFRoS)** (University of Girona, Spain & ELTE, Hungary) as a fully funded scholar. For my industrial master's thesis at **European Knowledge Centre Ltd. (EUROKNOWS), Hungary**, I proposed and evaluated three progressively complex semantic mapping pipelines for mobile robots, from a YOLO26 classical baseline to SAM2 + Qwen2.5-VL 3B open-vocabulary perception, improving Semantic Label Accuracy from 0.667 to 1.000, validated across 5 simulation environments and a real-world lab setting.
 
-Across this journey I have implemented systems end-to-end: from bare-metal embedded code to deep learning training pipelines, from kinematic controllers to EKF-SLAM, from path planners to speech-driven robot navigation — always on real or simulated hardware, always in ROS.
+Across this journey I have implemented systems end-to-end: from embedded code to deep learning training pipelines, from kinematic controllers to EKF-SLAM, from path planners to speech-driven robot navigation, tested on real and simulated robots with ROS/ROS 2.
 
 ---
 
 ## What I Have Built
 
-- **Autonomous field robots** — swarm intelligence (PSO), embedded microcontrollers, IR/PIR sensing, inter-robot transceiver communication
-- **CNC & automation systems** — Arduino-based X-Y plotter, PLC programming with CoDeSys, industrial robot manipulation with CIROS
-- **Deep learning models** for super-resolution and object detection
+- **Autonomous field robots**: swarm intelligence, embedded microcontrollers, IR/PIR sensing, inter-robot transceiver communication
+- **CNC & automation systems**: Arduino-based X-Y plotter, PLC programming with CoDeSys, industrial robot manipulation with CIROS
+- **Deep learning models** for super-resolution and object detection, with edge deployment (quantization, TensorRT on Jetson)
 - **Nature-inspired optimization frameworks** for urban infrastructure planning using GIS data
-- **Perception & Navigation pipelines** for mobile robots — RGB-D, LiDAR, ArUco, EKF-SLAM
+- **Perception & navigation pipelines** for mobile robots: RGB-D, LiDAR, ArUco, EKF-SLAM
 - **Kinematic controllers** for mobile manipulators using task-priority redundancy resolution
-- **Kinodynamic planners** combining RRT, spline smoothing, and Pure Pursuit control
-- **Vision–Language semantic mapping** — YOLO26, SAM2, Qwen2.5-VL 3B pipelines with ray casting + triangulation + DBSCAN spatial estimation, validated sim and real-world
+- **Kinodynamic planners** combining RRT, spline smoothing and Pure Pursuit control
+- **Vision-language semantic mapping**: YOLO26, SAM2 and Qwen2.5-VL 3B pipelines with ray casting, triangulation and DBSCAN spatial estimation, validated in simulation and the real world
 
 ---
 
@@ -47,6 +47,9 @@ Across this journey I have implemented systems end-to-end: from bare-metal embed
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=flat&logo=ros&logoColor=white)
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
 ![Gazebo](https://img.shields.io/badge/Gazebo-FF6600?style=flat&logoColor=white)
+![Stonefish](https://img.shields.io/badge/Stonefish-1E6091?style=flat&logoColor=white)
+![MoveIt](https://img.shields.io/badge/MoveIt-2C3E50?style=flat&logoColor=white)
+![RViz](https://img.shields.io/badge/RViz-34495E?style=flat&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
@@ -55,14 +58,33 @@ Across this journey I have implemented systems end-to-end: from bare-metal embed
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=flat&logoColor=white)
+![SAM2](https://img.shields.io/badge/SAM%2FSAM2-0467DF?style=flat&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+
+**Vision-Language & Speech**
+
+![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat&logoColor=white)
+![Qwen2.5-VL](https://img.shields.io/badge/Qwen2.5--VL-5A29E4?style=flat&logoColor=white)
+![LLaVA](https://img.shields.io/badge/LLaVA-6B46C1?style=flat&logoColor=white)
+![Vosk](https://img.shields.io/badge/Vosk-2E8B57?style=flat&logoColor=white)
+
+**Edge AI**
+
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat&logo=nvidia&logoColor=white)
+![Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat&logo=nvidia&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 
 **3D Reconstruction & Neural Rendering**
 
-![OpenCV](https://img.shields.io/badge/Camera_Calibration-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Camera Calibration](https://img.shields.io/badge/Camera_Calibration-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Open3D](https://img.shields.io/badge/Open3D-3B3B3B?style=flat&logoColor=white)
 ![COLMAP](https://img.shields.io/badge/COLMAP-000000?style=flat&logoColor=white)
+![Meshroom](https://img.shields.io/badge/Meshroom-2F4F4F?style=flat&logoColor=white)
 ![GaussianSplatting](https://img.shields.io/badge/Gaussian_Splatting-4B0082?style=flat&logoColor=white)
-![Photogrammetry](https://img.shields.io/badge/Photogrammetry-8A2BE2?style=flat&logoColor=white)
 
 **Engineering & Embedded**
 
@@ -77,38 +99,40 @@ Across this journey I have implemented systems end-to-end: from bare-metal embed
 
 ## Selected Projects
 
-### 🧠 [VLM Thesis — Semantic Mapping for Autonomous Indoor Robots](https://github.com/ByteMastee/vlm-thesis)
-Designed and benchmarked three progressively complex semantic mapping pipelines for mobile robotics — from a YOLO26 classical baseline to SAM2 open-vocabulary segmentation combined with Qwen2.5-VL 3B. Shared spatial backbone uses ray casting, pairwise triangulation, and DBSCAN clustering to estimate 2D object positions from image-plane detections. Improved Semantic Label Accuracy from 0.667 to 1.000; Pipeline 3 achieved MCS = 1.000 in real-world deployment. Validated across 5 Gazebo simulation environments + 1 real-world lab setting using a 5-metric evaluation framework. Post-thesis extensions include dual-camera architecture, live streaming semantic mapping, and an LLM orchestrator (Llama 3.2 3B via Ollama) for natural-language-to-Nav2-goal resolution.
+### 🧠 [VLM Thesis: Semantic Mapping for Autonomous Indoor Robots](https://github.com/ByteMastee/vlm-thesis)
+Designed and benchmarked three progressively complex semantic mapping pipelines for mobile robots, from a YOLO26 classical baseline to SAM2 open-vocabulary segmentation combined with Qwen2.5-VL 3B. A shared spatial backbone uses ray casting, pairwise triangulation and DBSCAN clustering to estimate 2D object positions from image-plane detections. Improved Semantic Label Accuracy from 0.667 to 1.000; Pipeline 3 achieved MCS = 1.000 in real-world deployment. Validated across 5 Gazebo simulation environments and 1 real-world lab setting using a 5-metric evaluation framework. Post-thesis extensions include a dual-camera architecture, live streaming semantic mapping, and an LLM orchestrator (Llama 3.2 3B via Ollama) for natural-language-to-Nav2-goal resolution.
 
 **Stack:** ROS2 Humble · YOLO26 · SAM2 · Qwen2.5-VL 3B · Gazebo · Python · Docker
 
 ---
 
-### 🗣️ [OTNav — Speech-Commanded Object Navigation](https://github.com/IFRoS-ELTE/OTNav)
-A mobile robot that receives spoken commands (*"go to the red chair"*), detects and localizes the object in 3D using RGB-D + YOLO, and navigates safely — with active frontier-based search if the object is not visible. Built on AgileX SCOUT Mini with ROS, running end-to-end in real-time.
+### 🗣️ [OTNav: Speech-Commanded Object Navigation](https://github.com/IFRoS-ELTE/OTNav)
+A mobile robot that receives spoken commands (*"go to the red chair"*), detects and localizes the object in 3D using RGB-D + YOLO, and navigates safely, with active frontier-based search if the object is not visible. Built on AgileX SCOUT Mini with ROS, running end-to-end in real time.
 
-### 🤖 Mobile Manipulator — Task-Priority Kinematic Control
-Full pick-and-place system on TurtleBot2 + uArm Swift Pro using hierarchical null-space control, ArUco marker detection, and dead reckoning. 11 sequentially ordered tasks executed autonomously in Stonefish simulation and deployed on real hardware.
+**My contribution (three-member team):** speech pipeline (speech recognition, intent parsing, command validation) and the perception stack (YOLO detection, colour filtering, RGB-D fusion for 3D target position, filtering of moving or hand-held objects).
 
-### 📍 Bearing-Only EKF-SLAM (FEMKSLAM)
-Lightweight SLAM fusing odometry, IMU, and bearing-only ArUco observations. Demonstrated robust re-localization after deliberate high-speed drift and wall collision which was validated in simulation and real-world indoor environments.
+### 🤖 Mobile Manipulator: Task-Priority Kinematic Control · [Report (PDF)](ADD-LINK)
+Full pick-and-place system on TurtleBot2 + uArm Swift Pro using hierarchical null-space control, ArUco marker detection and dead reckoning. 11 sequentially ordered tasks executed autonomously in Stonefish simulation and deployed on real hardware.
 
-### 🗺️ Kinodynamic Frontier Exploration Planner
-RRT + tensioned B-spline smoothing + Pure Pursuit controller for continuous forward-motion exploration of unknown maps. Achieved full coverage in 65.7% of 35 simulation runs with under 1 forced stop per run on average, also deployed and tested on a real TurtleBot platform.
+### 📍 Bearing-Only EKF-SLAM (FEMKSLAM) · [Report (PDF)](ADD-LINK)
+Lightweight SLAM fusing odometry, IMU and bearing-only ArUco observations. Demonstrated robust re-localization after deliberate high-speed drift and wall collision, validated in simulation and real-world indoor environments.
 
-### 🔧 3D Perception of PCBs — Multi-View Imaging & Fiducial-Based Metric Calibration
-Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against differentiable Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for camera calibration and coordinate frame definition. Explored a U-Net based deep learning model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
+### 🗺️ Kinodynamic Frontier Exploration Planner · [Report (PDF)](ADD-LINK)
+RRT + tensioned B-spline smoothing + Pure Pursuit controller for continuous forward-motion exploration of unknown maps. Achieved full coverage in 65.7% of 35 simulation runs with under 1 forced stop per run on average, and was also deployed and tested on a real TurtleBot platform.
+
+### 🔧 3D Perception of PCBs: Multi-View Imaging & Fiducial-Based Metric Calibration · [Report (PDF)](ADD-LINK)
+Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for scale recovery and coordinate frame definition. Explored a U-Net model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
 
 **Stack:** Meshroom · Gaussian Splatting (Jawset Potshot) · OpenCV · COLMAP · Python · U-Net
 
-### 🔬 Urban Rail Network Optimization · [Taylor & Francis 2024](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/) · [arXiv](https://arxiv.org/abs/2407.17508)
-AI-driven optimization framework for urban rail network planning integrating GIS spatial data with nature-inspired algorithms (PSO, GA). Evaluated across real urban landscape datasets and published as a Taylor & Francis book chapter.
+### 🔬 Urban Rail Network Optimization · [Taylor & Francis 2025](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/) · [arXiv 2024](https://arxiv.org/abs/2407.17508)
+AI-driven route planning for an urban rail network, using a modified Ant Colony Optimization algorithm with GIS, census and land-use data. The optimal route was benchmarked against traditional planning on workforce, cost and time, and published as a Taylor & Francis book chapter.
 
 ### 🛰️ Super-Resolution for Aerial Imagery · [IEEE ICCSC 2024](https://ieeexplore.ieee.org/abstract/document/10830430)
-GAN-based super-resolution architecture benchmarked against existing works on aerial military imagery datasets — outperformed state-of-the-art on PSNR/SSIM metrics.
+Built, trained and compared SRCNN, GAN and SRGAN models for image super-resolution across four datasets, including aerial imagery, analysing the trade-off between visual quality and inference speed.
 
 ### 🤖 Intelligent Swarm Robots for Surveillance
-5 autonomous field robots with PSO-based swarm intelligence, IR/PIR sensing, and transceiver-based inter-robot communication. Bachelor's dissertation: state-funded research grant recipient.
+5 autonomous field robots with swarm intelligence, IR/PIR sensing and transceiver-based inter-robot communication. Bachelor's dissertation, funded by a Tamil Nadu State Council for Science & Technology student project grant.
 
 ## Publications
 
@@ -116,14 +140,15 @@ GAN-based super-resolution architecture benchmarked against existing works on ae
 [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.04087)
 [![Taylor & Francis](https://img.shields.io/badge/Taylor_%26_Francis-0C2340?style=flat&logoColor=white)](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/)
 
-- **Generation of Super-Resolved Images Using Deep Neural Networks** — [IEEE ICCSC 2024](https://ieeexplore.ieee.org/abstract/document/10830430)
-- **Advanced AI Strategy for Urban Rail Network Design using Nature-Inspired Algorithms** — [Taylor & Francis 2024](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/) · [arXiv](https://arxiv.org/abs/2407.17508)
-- **AI Based Navigation in Quasi Structured Environment** — [arXiv 2023](https://arxiv.org/abs/2407.04087)
+- **Generation of Super-Resolved Images Using Deep Neural Networks**, [IEEE ICCSC 2024](https://ieeexplore.ieee.org/abstract/document/10830430)
+- **Advanced Artificial Intelligence Strategy for Efficient Urban Rail Network Design in Urban Landscape using Nature-Inspired Algorithms**, [Taylor & Francis Book Chapter 2025](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/)
+- **Advanced Artificial Intelligence Strategy for Optimizing Urban Rail Network Design using Nature-Inspired Algorithms**, [arXiv Preprint 2024](https://arxiv.org/abs/2407.17508)
+- **Artificial Intelligence Based Navigation in Quasi Structured Environment**, [arXiv Preprint 2024](https://arxiv.org/abs/2407.04087)
 
 ---
 
 <div align="center">
 
-*Erasmus Mundus Scholar · IEEE Published · State-Funded Researcher · Smart India Hackathon 2022 Finalist*
+*Erasmus Mundus Scholar · IEEE Published · TNSCST Student Project Grant · Smart India Hackathon 2022 National Finalist*
 
 </div>
