@@ -27,7 +27,7 @@ Across this journey I have implemented systems end-to-end: from embedded code to
 
 ## What I Have Built
 
-- **Autonomous field robots**: swarm intelligence, embedded microcontrollers, IR/PIR sensing, inter-robot transceiver communication
+- **Autonomous field robots**: swarm intelligence (PSO), embedded microcontrollers, IR/PIR sensing, inter-robot transceiver communication
 - **CNC & automation systems**: Arduino-based X-Y plotter, PLC programming with CoDeSys, industrial robot manipulation with CIROS
 - **Deep learning models** for super-resolution and object detection, with edge deployment (quantization, TensorRT on Jetson)
 - **Nature-inspired optimization frameworks** for urban infrastructure planning using GIS data
@@ -132,7 +132,7 @@ AI-driven route planning for an urban rail network, using a modified Ant Colony 
 Built, trained and compared SRCNN, GAN and SRGAN models for image super-resolution across four datasets, including aerial imagery, analysing the trade-off between visual quality and inference speed.
 
 ### 🤖 Intelligent Swarm Robots for Surveillance
-5 autonomous field robots with swarm intelligence, IR/PIR sensing and transceiver-based inter-robot communication. Bachelor's dissertation, funded by a Tamil Nadu State Council for Science & Technology student project grant.
+5 autonomous field robots with PSO-based swarm intelligence, IR/PIR sensing and transceiver-based inter-robot communication. Bachelor's dissertation, funded by a Tamil Nadu State Council for Science & Technology student project grant.
 
 ## Publications
 
