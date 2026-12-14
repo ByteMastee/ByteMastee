@@ -111,16 +111,16 @@ A mobile robot that receives spoken commands (*"go to the red chair"*), detects 
 
 **My contribution (three-member team):** speech pipeline (speech recognition, intent parsing, command validation) and the perception stack (YOLO detection, colour filtering, RGB-D fusion for 3D target position, filtering of moving or hand-held objects).
 
-### 🤖 Mobile Manipulator: Task-Priority Kinematic Control · [Report (PDF)](ADD-LINK)
+### 🤖 Mobile Manipulator: Task-Priority Kinematic Control · [Report (PDF)](https://github.com/ByteMastee/ByteMastee/blob/main/Hands_On_Intervention_Report.pdf)
 Full pick-and-place system on TurtleBot2 + uArm Swift Pro using hierarchical null-space control, ArUco marker detection and dead reckoning. 11 sequentially ordered tasks executed autonomously in Stonefish simulation and deployed on real hardware.
 
-### 📍 Bearing-Only EKF-SLAM (FEKFSLAM) · [Report (PDF)](ADD-LINK)
+### 📍 Bearing-Only EKF-SLAM (FEKFSLAM) · [Report (PDF)](https://github.com/ByteMastee/ByteMastee/blob/main/Hands_On_Localization_Report.pdf)
 Lightweight SLAM fusing odometry, IMU and bearing-only ArUco observations. Demonstrated robust re-localization after deliberate high-speed drift and wall collision, validated in simulation and real-world indoor environments.
 
-### 🗺️ Kinodynamic Frontier Exploration Planner · [Report (PDF)](ADD-LINK)
+### 🗺️ Kinodynamic Frontier Exploration Planner · [Report (PDF)](https://github.com/ByteMastee/ByteMastee/blob/main/Hands_On_Planning_Report.pdf)
 RRT + tensioned B-spline smoothing + Pure Pursuit controller for continuous forward-motion exploration of unknown maps. Achieved full coverage in 65.7% of 35 simulation runs with under 1 forced stop per run on average, and was also deployed and tested on a real TurtleBot platform.
 
-### 🔧 3D Perception of PCBs: Multi-View Imaging & Fiducial-Based Metric Calibration · [Report (PDF)](ADD-LINK)
+### 🔧 3D Perception of PCBs: Multi-View Imaging & Fiducial-Based Metric Calibration · [Report (PDF)](https://github.com/ByteMastee/ByteMastee/blob/main/Hands_On_Perception_Report.pdf)
 Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for scale recovery and coordinate frame definition. Explored a U-Net model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
 
 **Stack:** Meshroom · Gaussian Splatting (Jawset Potshot) · OpenCV · COLMAP · Python · U-Net
