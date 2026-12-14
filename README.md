@@ -114,7 +114,7 @@ A mobile robot that receives spoken commands (*"go to the red chair"*), detects 
 ### 🤖 Mobile Manipulator: Task-Priority Kinematic Control · [Report (PDF)](ADD-LINK)
 Full pick-and-place system on TurtleBot2 + uArm Swift Pro using hierarchical null-space control, ArUco marker detection and dead reckoning. 11 sequentially ordered tasks executed autonomously in Stonefish simulation and deployed on real hardware.
 
-### 📍 Bearing-Only EKF-SLAM (FEMKSLAM) · [Report (PDF)](ADD-LINK)
+### 📍 Bearing-Only EKF-SLAM (FEFKSLAM) · [Report (PDF)](ADD-LINK)
 Lightweight SLAM fusing odometry, IMU and bearing-only ArUco observations. Demonstrated robust re-localization after deliberate high-speed drift and wall collision, validated in simulation and real-world indoor environments.
 
 ### 🗺️ Kinodynamic Frontier Exploration Planner · [Report (PDF)](ADD-LINK)
