@@ -121,9 +121,9 @@ Lightweight SLAM fusing odometry, IMU and bearing-only ArUco observations. Demon
 RRT + tensioned B-spline smoothing + Pure Pursuit controller for continuous forward-motion exploration of unknown maps. Achieved full coverage in 65.7% of 35 simulation runs with under 1 forced stop per run on average, and was also deployed and tested on a real TurtleBot platform.
 
 ### 🔧 3D Perception of PCBs: Multi-View Imaging & Fiducial-Based Metric Calibration · [Report (PDF)](https://github.com/ByteMastee/ByteMastee/blob/main/Hands_On_Perception_Report.pdf)
-Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against Gaussian Splatting (Jawset Potshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for scale recovery and coordinate frame definition. Explored a U-Net model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
+Metric-accurate 3D reconstruction pipeline for printed circuit boards, comparing traditional photogrammetry (Meshroom SfM/MVS) against Gaussian Splatting (Jawset Postshot). Achieved scale-accurate reconstructions using CC Tag fiducial markers for scale recovery and coordinate frame definition. Explored a U-Net model for specular reflection mitigation on reflective PCB surfaces, and designed a controlled photographic capture setup (ND filtering, rotating platform, enclosed lighting) to improve reconstruction quality.
 
-**Stack:** Meshroom · Gaussian Splatting (Jawset Potshot) · OpenCV · COLMAP · Python · U-Net
+**Stack:** Meshroom · Gaussian Splatting (Jawset Postshot) · OpenCV · COLMAP · Python · U-Net
 
 ### 🔬 Urban Rail Network Optimization · [Taylor & Francis 2025](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003530190-25/) · [arXiv 2024](https://arxiv.org/abs/2407.17508)
 AI-driven route planning for an urban rail network, using a modified Ant Colony Optimization algorithm with GIS, census and land-use data. The optimal route was benchmarked against traditional planning on workforce, cost and time, and published as a Taylor & Francis book chapter.
